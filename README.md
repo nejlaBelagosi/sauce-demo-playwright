@@ -41,10 +41,10 @@ This repository contains **functional and end-to-end testing** of web applicatio
 ---
 
 ## 📄 PDF Report
-**Filename:** `Web_Testing_Playwright_Report.pdf`  
+**Filename:** `Zadatak - izvjestaj.pdf`  
 **Description:** Detailed report including all test scenarios, steps, screenshots, and results.
 
-[📥 Download PDF](./Report/Web_Testing_Playwright_Report.pdf)
+[📥 Download PDF](./Report/Zadatak%20-%20izvjestaj.pdf)
 
 ---
 
