@@ -68,8 +68,8 @@ sauce-demo-playwright/
 ---
 
 ## ⚡ How to Use
-1. Clone the repository:
 ```
+1. Clone the repository:
 git clone https://github.com/yourusername/Playwright-Web-Testing.git
 2. Install dependencies:
 npm install
