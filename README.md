@@ -49,3 +49,32 @@ This repository contains **functional and end-to-end testing** of web applicatio
 ---
 
 ## 📂 Repository Structure
+```
+sauce-demo-playwright/
+├─ .github/
+│  └─ workflows/
+├─ Report/
+│  └─ Zadatak - izvjestaj.pdf
+├─ tests-examples/
+├─ tests/
+├─ .gitignore
+├─ README.md
+├─ package-lock.json
+├─ package.json
+└─ playwright.config.ts
+```
+
+
+---
+
+## ⚡ How to Use
+1. **Clone the repository:**
+```
+git clone https://github.com/yourusername/Playwright-Web-Testing.git
+2. Install dependencies:
+npm install
+3. Run tests:
+npx playwright test
+4. View PDF report in Report folder for detailed test results.
+```
+
