@@ -16,7 +16,7 @@ This repository contains **functional and end-to-end testing** of web applicatio
 
 | Website | Description | Link / Repository |
 |---------|------------|-----------------|
-| Zazzle | Functional and UX testing of web-shop scenarios | Zazzle | [Visit](https://www.zazzle.com) |
+| Zazzle | Functional and UX testing of web-shop scenarios | [Visit](https://www.zazzle.com) |
 | Sauce Demo | Functional and UX testing of web-shop scenarios | [Visit](https://www.saucedemo.com) |
 
 ---
